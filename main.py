@@ -16,12 +16,12 @@ MAX_LEN = 240
 DEFAULT_OUTPUT = "/output/entry.txt"
 
 # --- the line ---------------------------------------------------------------
-# Drafted against the brief: Moon speaking as itself, wry and old and a little
-# tired of being wished upon, with the turn landing before the last word.
+# The Moon answers as a tired record-keeper, not a genie: it cannot grant, it
+# can only remember, and it has been remembering the same three items for years.
 LINE = (
-    "I heard it. Money, love, a sign: same three as last night, and the night "
-    "before. I'm a rock; remembering is all I've got, and nine years of it "
-    "means this isn't a wish anymore, it's a subscription."
+    "I heard it. Money, love, a sign: same three as last night. I'm a rock; "
+    "remembering is all I've got, and nine years of it turned a wish into "
+    "a subscription."
 )
 # ---------------------------------------------------------------------------
 
